@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=230&section=header&text=S%C3%A8na%20D'ALMEIDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%E2%80%94%20BACKEND%20%7C%20APIs%20%7C%20ARCHITECTURE&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=230&section=header&text=S%C3%A8na%20G%C3%A9deon%20D%27ALMEIDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%E2%80%94%20BACKEND%20%7C%20APIs%20%7C%20ARCHITECTURE&descAlignY=58&descSize=18" width="100%"/>   
 
 <h2>Concevoir. Construire. Maîtriser.</h2>
 
@@ -37,7 +37,7 @@
 
 ## 👨‍💻 À propos
 
-Je suis **Sèna D'ALMEIDA**, **Full-Stack Developer** basé au Bénin, avec une forte orientation vers le **Backend, les APIs et l'architecture logicielle**.
+Je suis **Sèna Gédéon D'ALMEIDA**, **Full-Stack Developer** basé au Bénin, avec une forte orientation vers le **Backend, les APIs et l'architecture logicielle**.
 
 Je conçois et développe des applications web en portant une attention particulière à la **structure du code, la logique métier, la sécurité, les performances et la maintenabilité**.
 
@@ -185,43 +185,43 @@ J'intègre également les outils nécessaires au cycle de vie d'une application 
 
 <div align="center">
 
-### BACKEND
+### ⚡ CORE — BACKEND
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,php,laravel&theme=light" />
-
-<br>
-
-`TypeScript` · `Node.js` · `NestJS` · `Express` · `PHP` · `Laravel`
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,postgres&theme=light" />
 
 <br>
 
-### FRONTEND
-
-<img src="https://skillicons.dev/icons?i=js,react,vue&theme=light" />
+`TypeScript` · `Node.js` · `NestJS` · `Express` · `PostgreSQL`
 
 <br>
 
-`JavaScript` · `React` · `Vue.js`
+### 🌐 FULL-STACK
+
+<img src="https://skillicons.dev/icons?i=js,vue,react,php,laravel&theme=light" />
 
 <br>
 
-### DATA & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker&theme=light" />
+`JavaScript` · `Vue.js` · `React` · `PHP` · `Laravel`
 
 <br>
 
-`PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `Docker`
+### 🗄️ DATA
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" />
 
 <br>
 
-### ENGINEERING TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=light" />
+`PostgreSQL` . `MySQL` · `Redis`
 
 <br>
 
-`Git` · `GitHub` · `Linux` · `VS Code`
+### ⚙️ ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker&theme=light" />
+
+<br>
+
+`Git` · `GitHub` · `Linux` · `Docker`
 
 </div>
 
