@@ -185,43 +185,71 @@ J'intègre également les outils nécessaires au cycle de vie d'une application 
 
 <div align="center">
 
-### ⚡ CORE — BACKEND
+<table width="100%">
+<tr>
+<th width="25%">⚡ Backend</th>
+<th width="25%">🌐 Frontend</th>
+<th width="25%">🗄️ Data</th>
+<th width="25%">⚙️ Engineering</th>
+</tr>
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,postgres&theme=light" />
+<tr>
 
-<br>
+<td width="25%" align="center" valign="top">
 
-`TypeScript` · `Node.js` · `NestJS` · `Express` · `PostgreSQL`
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs&theme=light" />
+<img src="https://skillicons.dev/icons?i=express,php,laravel&theme=light" />
 
-<br>
+<br><br>
 
-### 🌐 FULL-STACK
+<strong>TypeScript</strong><br>
+Node.js · NestJS · Express<br>
+PHP · Laravel
 
-<img src="https://skillicons.dev/icons?i=js,vue,react,php,laravel&theme=light" />
+</td>
 
-<br>
+<td width="25%" align="center" valign="top">
 
-`JavaScript` · `Vue.js` · `React` · `PHP` · `Laravel`
+<img src="https://skillicons.dev/icons?i=js,react,vue&theme=light" />
 
-<br>
+<br><br><br><br>
 
-### 🗄️ DATA
+<strong>JavaScript</strong><br>
+React · Vue.js
+
+</td>
+
+<td width="25%" align="center" valign="top">
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" />
 
+<br><br><br><br>
+
+<strong>PostgreSQL</strong><br>
+MySQL · Redis
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+<img src="https://skillicons.dev/icons?i=git,github,linux&theme=light" />
+<img src="https://skillicons.dev/icons?i=docker&theme=light" />
+
+<br><br>
+
+<strong>Git</strong> · GitHub<br>
+Linux · Docker
+
+</td>
+
+</tr>
+</table>
+
 <br>
 
-`PostgreSQL` . `MySQL` · `Redis`
-
-<br>
-
-### ⚙️ ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker&theme=light" />
-
-<br>
-
-`Git` · `GitHub` · `Linux` · `Docker`
+<sub>
+<strong>Development Environment</strong> · VS Code · WebStorm
+</sub>
 
 </div>
 
