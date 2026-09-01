@@ -197,6 +197,8 @@ J'intègre également les outils nécessaires au cycle de vie d'une application 
 
 <td width="25%" align="center" valign="top">
 
+<br>
+
 <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs&theme=light" />
 <img src="https://skillicons.dev/icons?i=express,php,laravel&theme=light" />
 
@@ -210,6 +212,8 @@ PHP · Laravel
 
 <td width="25%" align="center" valign="top">
 
+<br>
+
 <img src="https://skillicons.dev/icons?i=js,react,vue&theme=light" />
 
 <br><br><br><br>
@@ -221,6 +225,8 @@ React · Vue.js
 
 <td width="25%" align="center" valign="top">
 
+<br>
+
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" />
 
 <br><br><br><br>
@@ -231,6 +237,8 @@ MySQL · Redis
 </td>
 
 <td width="25%" align="center" valign="top">
+
+<br>
 
 <img src="https://skillicons.dev/icons?i=git,github,linux&theme=light" />
 <img src="https://skillicons.dev/icons?i=docker&theme=light" />
