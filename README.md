@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=230&section=header&text=S%C3%A8na%20G%C3%A9deon%20D%27ALMEIDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%E2%80%94%20BACKEND%20%7C%20APIs%20%7C%20ARCHITECTURE&descAlignY=58&descSize=18" width="100%"/>   
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=230&section=header&text=S%C3%A8na%20G%C3%A9d%C3%A9on%20D%27ALMEIDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%E2%80%94%20BACKEND%20%7C%20APIs%20%7C%20ARCHITECTURE&descAlignY=58&descSize=18" width="100%"/>   
 
 <h2>Concevoir. Construire. Maîtriser.</h2>
 
