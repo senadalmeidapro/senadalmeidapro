@@ -248,7 +248,7 @@ Linux · Docker
 <br>
 
 <sub>
-<strong>Development Environment</strong> · <img src="https://skillicons.dev/icons?i=vscode&theme=light" width="16"/> VS Code · <img src="https://skillicons.dev/icons?i=webstorm&theme=light" width="16"/> WebStorm
+<strong>Development Environment</strong> · <img src="https://skillicons.dev/icons?i=vscode&theme=light" width="32"/> VS Code · <img src="https://skillicons.dev/icons?i=webstorm&theme=light" width="32"/> WebStorm
 </sub>
 
 </div>
@@ -307,7 +307,7 @@ I don't see development as a mere succession of features.
 
 For me, a project moves through several dimensions:
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="50%" valign="top">
 
@@ -341,26 +341,7 @@ For me, a project moves through several dimensions:
 <div align="center">
 
 <a href="https://github.com/senadalmeidapro">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=senadalmeidapro&show_icons=true&title_color=0077b6&icon_color=00b4d8&text_color=333333&border_color=e1e4e8&hide_border=false&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=senadalmeidapro&layout=compact&title_color=0077b6&text_color=333333&border_color=e1e4e8&langs_count=8&hide=html,css"/>
-</a>
-
-<br>
-
-<a href="https://github.com/senadalmeidapro">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=senadalmeidapro&border=e1e4e8&ring=0077b6&fire=00b4d8&currStreakLabel=0077b6"/>
-</a>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=senadalmeidapro&no-frame=true&column=7&margin-w=10&ring=00b4d8&title_color=0077b6"/>
 </a>
 
 </div>
