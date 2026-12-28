@@ -52,6 +52,7 @@ I aim to build software that is not only functional, but also understandable, ma
 ---
 
 ## Technical Expertise
+<div align="center">
 
 <table>
 <tr>
@@ -109,6 +110,9 @@ I aim to build software that is not only functional, but also understandable, ma
 </td>
 </tr>
 </table>
+
+</div>
+
 
 ---
 
@@ -178,6 +182,8 @@ It combines an editorial portfolio with a private management environment.
 
 I approach software development as a structured engineering process.
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -212,6 +218,8 @@ Integrate development workflows, deploy applications, and improve existing syste
 </td>
 </tr>
 </table>
+
+</div>
 
 > I focus on understanding the system behind a feature, not just implementing the feature itself.
 
