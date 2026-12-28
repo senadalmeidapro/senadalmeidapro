@@ -1,424 +1,277 @@
+# Sèna Gédéon D'ALMEIDA — GitHub Profile
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=230&section=header&text=S%C3%A8na%20G%C3%A9d%C3%A9on%20D%27ALMEIDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%E2%80%94%20BACKEND%20%7C%20APIs%20%7C%20ARCHITECTURE&descAlignY=58&descSize=18&descFontColor=90e0ef" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=220&section=header&text=S%C3%A8na%20G%C3%A9d%C3%A9on%20D%27ALMEIDA&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=BACKEND-FIRST%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=19&descFontColor=90e0ef" width="100%"/>
 
-<h2>Design. Build. Master.</h2>
+### Design. Engineer. Deliver.
 
-<p>
-  <strong>Full-Stack Developer</strong> specialized in designing web applications,
-  APIs, and structured software systems.
-</p>
+**Backend Engineering · API Development · Software Architecture**
 
-<p>
-  <em>Backend • APIs • Architecture • Full-Stack • Engineering</em>
-</p>
+Building structured applications and reliable software solutions.
 
-<br>
+<br/>
 
 <a href="https://github.com/senadalmeidapro">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/senadalmeida">
 <img src="https://img.shields.io/badge/LinkedIn-0077B6?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
 <a href="mailto:senadalmeidapro@gmail.com">
 <img src="https://img.shields.io/badge/Email-023e8a?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=senadalmeidapro&style=for-the-badge&color=0077b6&label=PROFILE+VIEWS"/>
-
-</div>
-
----
-
-## 👨‍💻 About
-
-I'm **Sèna Gédéon D'ALMEIDA**, a **Full-Stack Developer** based in Benin, with a strong focus on **Backend, APIs, and software architecture**.
-
-I design and build web applications with careful attention to **code structure, business logic, security, performance, and maintainability**.
-
-My approach rests on a simple conviction:
-
-> **Good software doesn't just work. It has to be thought out, structured, and able to evolve.**
-
-I work both on designing a backend and on integrating it with a frontend interface, a database, or its runtime environment.
-
----
-
-<div align="center">
-
-## ⚡ Engineering Mindset
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 🧠 THINK
-Analyze
-Understand
-Design
-
-</td>
-<td align="center" width="25%">
-
-### 🔨 BUILD
-Architect
-Develop
-Integrate
-
-</td>
-<td align="center" width="25%">
-
-### ✅ VERIFY
-Test
-Debug
-Secure
-
-</td>
-<td align="center" width="25%">
-
-### 🚀 EVOLVE
-Refactor
-Optimize
-Grow
-
-</td>
-</tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=senadalmeidapro&style=flat-square&color=0077b6&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 🎯 Expertise
+## About Me
+
+I'm **Sèna Gédéon D'ALMEIDA**, a **Backend-first Full-Stack Developer** based in Cotonou, Benin.
+
+My work focuses on backend engineering, API development, and the design of structured web applications.
+
+I approach software development from an engineering perspective: understanding requirements, defining application structure, implementing business logic, managing data, and integrating components into coherent solutions.
+
+My technical interests include:
+
+- **Backend Engineering:** Application logic, API development, and server-side systems.
+- **Software Architecture:** Modularity, separation of concerns, and maintainable application design.
+- **Database Engineering:** Data modeling, relational databases, and persistence.
+- **Application Security:** Authentication, authorization, validation, and secure data handling.
+- **Full-Stack Development:** Connecting backend systems with functional and accessible interfaces.
+- **Software Delivery:** Development workflows, Linux environments, Docker, and CI/CD.
+
+I aim to build software that is not only functional, but also understandable, maintainable, and designed to evolve.
+
+---
+
+## Technical Expertise
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
 ### Backend Engineering
 
-I develop APIs and backend services around topics such as:
-
-* Application architecture
-* REST API design
-* Business logic
-* Authentication & authorization
-* Data validation
-* Error handling
-* Application security
-* Real-time communication
-* Data persistence
+- Server-side application development
+- REST API design and implementation
+- Business logic and service organization
+- Authentication and authorization
+- Request validation and error handling
+- Database integration
+- Application security
 
 </td>
-
 <td width="50%" valign="top">
 
-### Software Architecture
+### Software Design & Architecture
 
-I pay close attention to the internal structure of applications:
-
-* Separation of concerns
-* Modularity
-* Decoupling
-* Dependency management
-* Service organization
-* Application layer design
-* Maintainability
-* Scalability
+- Separation of concerns
+- Modular application design
+- Layered architecture
+- Dependency organization
+- Maintainability
+- Reusable application components
+- Technical problem analysis
 
 </td>
-
 </tr>
 <tr>
-
 <td width="50%" valign="top">
 
 ### Full-Stack Development
 
-I'm able to work across an entire application:
-
-* Web interfaces
-* Frontend/backend integration
-* State management
-* API consumption
-* Data flow
-* Technical user experience
+- Web application development
+- Frontend/backend integration
+- API consumption
+- Interface implementation
+- Application data flow
+- Client-server communication
 
 </td>
-
 <td width="50%" valign="top">
 
-### Engineering & Infrastructure
+### Engineering & Delivery
 
-I also integrate the tools needed throughout an application's lifecycle:
-
-* Git & GitHub
-* Linux
-* Docker
-* Databases
-* Development environments
-* Automation
-* CI/CD
+- Version control and collaboration
+- Linux development environments
+- Containerization with Docker
+- CI/CD workflows
+- Development and deployment processes
+- Testing and debugging practices
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-## 🧰 Technology Stack
+## Technology Stack
+
+My technical stack is organized around backend development, supported by frontend technologies, database systems, and engineering tools.
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<th width="25%">⚡ Backend</th>
-<th width="25%">🌐 Frontend</th>
-<th width="25%">🗄️ Data</th>
-<th width="25%">⚙️ Engineering</th>
-</tr>
+<table width="100%"> 
+<tr> 
+<th width="20%">Languages</th> 
+<th width="20%">Backend</th> 
+<th width="20%">Frontend</th> 
+<th width="20%">Databases</th> 
+<th width="20%">Engineering</th> 
+</tr> 
 
-<tr>
-
-<td width="25%" align="center" valign="top">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs&theme=light" />
-<img src="https://skillicons.dev/icons?i=express,php,laravel&theme=light" />
-
-<br><br>
-
-<strong>TypeScript</strong><br>
-Node.js · NestJS · Express<br>
-PHP · Laravel
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=js,react,vue&theme=light" />
-
-<br><br><br><br>
-
-<strong>JavaScript</strong><br>
-React · Vue.js
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" />
-
-<br><br><br><br>
-
-<strong>PostgreSQL</strong><br>
-MySQL · Redis
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=git,github,linux&theme=light" />
-<img src="https://skillicons.dev/icons?i=docker&theme=light" />
-
-<br><br>
-
-<strong>Git</strong> · GitHub<br>
-Linux · Docker
-
-</td>
-
-</tr>
+<tr> 
+<td align="center" valign="middle"> <img src="https://skillicons.dev/icons?i=ts,js,php&theme=light"/> <img src="https://skillicons.dev/icons?i=python&theme=light"/> </td> 
+<td align="center" valign="middle"> <img src="https://skillicons.dev/icons?i=express,nestjs,laravel&theme=light"/> </td> 
+<td align="center" valign="middle"> <img src="https://skillicons.dev/icons?i=react,vue&theme=light"/> </td> 
+<td align="center" valign="middle"> <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=light"/> </td> 
+<td align="center" valign="middle"> <img src="https://skillicons.dev/icons?i=linux,docker,git&theme=light"/> <img src="https://skillicons.dev/icons?i=github&theme=light"/> </td> 
+</tr> 
 </table>
-
-<br>
-
-<sub>
-<strong>Development Environment</strong> · <img src="https://skillicons.dev/icons?i=vscode&theme=light" width="32"/> VS Code · <img src="https://skillicons.dev/icons?i=webstorm&theme=light" width="32"/> WebStorm
-</sub>
 
 </div>
 
 ---
 
-## 🚀 What I Build
+## Featured Engineering Work
 
-I turn needs and ideas into **concrete software solutions**.
+Projects are the practical expression of my technical approach: analyzing problems, structuring applications, implementing solutions, and making engineering decisions.
 
-<div align="center">
+### Sena Studio
+
+<a href="https://github.com/senadalmeidapro/sena-studio">
+<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+**Personal Engineering Studio & Portfolio Platform**
+
+Sena Studio is a platform designed to bring together my professional identity, technical work, and engineering activities.
+
+It combines an editorial portfolio with a private management environment.
+
+**Core areas:**
+- Professional portfolio and technical case studies.
+- Content and professional profile management.
+- Client and engagement management.
+- Deliverable and invoice management.
+- Structured administration and operational workflows.
+
+**Engineering focus:**
+- Backend application design.
+- Structured data management.
+- Application architecture.
+- Administrative workflows.
+- Maintainability and extensibility.
+
+**Technologies:** Laravel · PostgreSQL · Docker · GitHub Actions.
+
+---
+
+## Engineering Approach
+
+I approach software development as a structured engineering process.
 
 <table>
 <tr>
-<td align="center" width="30%">
+<td width="50%" valign="top">
 
-### 🔧 BACKEND
-`APIs / REST`
-`Business Logic`
-`Security`
-`Databases`
+**01 — Analysis & Design**
 
-</td>
-<td align="center" width="10%">→</td>
-<td align="center" width="30%">
+Understand requirements, identify constraints, and translate business needs into technical specifications.
 
-### 🖥️ FULL-STACK
-`React / Vue`
-`Integration`
-`Interfaces`
-`Data Flow`
+**02 — Architecture**
+
+Define application boundaries, responsibilities, data structures, and component relationships.
+
+**03 — Implementation**
+
+Develop business logic, APIs, application interfaces, and database interactions.
 
 </td>
-<td align="center" width="10%">→</td>
-<td align="center" width="30%">
+<td width="50%" valign="top">
 
-### 🛠️ ENGINEERING
-`Git / Linux`
-`Docker`
-`CI/CD`
-`Automation`
+**04 — Validation**
+
+Test functionality, validate application behavior, and investigate defects.
+
+**05 — Security & Quality**
+
+Consider access control, data validation, error handling, and maintainability.
+
+**06 — Delivery & Evolution**
+
+Integrate development workflows, deploy applications, and improve existing systems.
 
 </td>
 </tr>
 </table>
 
-</div>
-
-I favor solutions that are **easy to understand, solid to maintain, and flexible enough to evolve**.
+> I focus on understanding the system behind a feature, not just implementing the feature itself.
 
 ---
 
-## 🔬 Engineering in Practice
+## Current Technical Focus
 
-I don't see development as a mere succession of features.
+I continuously develop my engineering capabilities across several complementary areas.
 
-For me, a project moves through several dimensions:
-
-<table width="100%" align="center">
-<tr>
-<td width="50%" valign="top">
-
-| Stage | Goal |
+| Domain | Technical direction |
 |:---|:---|
-| 🧠 **Analysis** | Understand the problem |
-| 🏗️ **Architecture** | Define a coherent structure |
-| 💻 **Development** | Turn the design into software |
-| ✅ **Validation** | Verify the system's behavior |
+| Backend Engineering | Laravel, NestJS, API design |
+| Database Engineering | PostgreSQL, MySQL |
+| Software Architecture | Application design, modularity, system design |
+| Application Quality | Security, testing, maintainability |
+| Infrastructure | Linux, Docker |
+| DevOps | CI/CD, automation, deployment workflows |
 
-</td>
-<td width="50%" valign="top">
-
-| Stage | Goal |
-|:---|:---|
-| 🔒 **Security** | Reduce risks and protect data |
-| ⚡ **Optimization** | Improve performance and quality |
-| 🚀 **Deployment** | Make the solution usable |
-| 🔧 **Maintenance** | Evolve the software over time |
-
-</td>
-</tr>
-</table>
-
-> **I build with a vision of the system, not just of the feature.**
+My longer-term direction is to strengthen my expertise in **Backend Engineering, Software Architecture, DevOps, and Cloud Infrastructure**.
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
 <a href="https://github.com/senadalmeidapro">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=senadalmeidapro&border=e1e4e8&ring=0077b6&fire=00b4d8&currStreakLabel=0077b6"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=senadalmeidapro&theme=default&hide_border=true&ring=0077b6&fire=00b4d8&currStreakLabel=0077b6" width="65%"/>
 </a>
 
 </div>
 
 ---
 
-## 📂 On This GitHub
+## Professional Opportunities
 
-Here you'll find:
+I'm open to opportunities where I can contribute to the design and development of software solutions.
 
-* 🔨 **Full-Stack** applications
-* ⚙️ **APIs** and **Backend** services
-* 🧪 Technical **experiments**
-* 🏗️ Work around **architecture**
-* 📚 Advanced **learning projects**
-* 🛠️ **Tools** and **automation**
+- Backend and Full-Stack Developer positions.
+- Backend/API development projects.
+- Freelance software development.
+- Technical collaborations.
 
-> **This profile is meant to show real technical growth through code, architectures, and projects.**
-
----
-
-## 📈 Current Focus
+**Location:** Cotonou, Benin
 
 <div align="center">
-
-|   BACKEND  |       ARCHITECTURE       |  ENGINEERING |
-| :--------: | :----------------------: | :----------: |
-| TypeScript | Application architecture |    Docker    |
-|   NestJS   |        API Design        |     Linux    |
-| PostgreSQL |         Security         | Git / GitHub |
-|    Redis   |          Testing         |     CI/CD    |
-
-</div>
-
-<br>
-
-I'm particularly strengthening my skills in **Backend Engineering, software architecture, databases, security, and the full application lifecycle**.
-
----
-
-## 🧭 My Direction
-
-I'm building my expertise around a clear goal:
-
-> **Design and deliver complete, reliable, and maintainable software.**
-
-From idea to architecture.
-From architecture to code.
-From code to tests.
-From tests to deployment.
-
-**From problem to solution.**
-
----
-
-<div align="center">
-
-## 🤝 Let's Build
-
-I'm open to **professional opportunities**, **freelance work**, and **technical collaborations**.
-
-<br>
 
 <a href="https://www.linkedin.com/in/senadalmeida">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Let's_connect-LinkedIn-0077B6?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
 <a href="mailto:senadalmeidapro@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-023e8a?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Contact_me-Email-023e8a?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-**Let's build something useful.**
+**Building software with structure, purpose, and engineering discipline.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=110&section=footer" width="100%"/>
 
 </div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=120&section=footer" width="100%"/>
