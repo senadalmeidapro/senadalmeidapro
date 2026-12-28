@@ -1,4 +1,4 @@
-# Sèna Gédéon D'ALMEIDA — GitHub Profile
+# Sèna Gédéon D'ALMEIDA - GitHub Profile
 
 <div align="center">
 
@@ -188,30 +188,30 @@ I approach software development as a structured engineering process.
 <tr>
 <td width="50%" valign="top">
 
-**01 — Analysis & Design**
+**01 - Analysis & Design**
 
 Understand requirements, identify constraints, and translate business needs into technical specifications.
 
-**02 — Architecture**
+**02 - Architecture**
 
 Define application boundaries, responsibilities, data structures, and component relationships.
 
-**03 — Implementation**
+**03 - Implementation**
 
 Develop business logic, APIs, application interfaces, and database interactions.
 
 </td>
 <td width="50%" valign="top">
 
-**04 — Validation**
+**04 - Validation**
 
 Test functionality, validate application behavior, and investigate defects.
 
-**05 — Security & Quality**
+**05 - Security & Quality**
 
 Consider access control, data validation, error handling, and maintainability.
 
-**06 — Delivery & Evolution**
+**06 - Delivery & Evolution**
 
 Integrate development workflows, deploy applications, and improve existing systems.
 
@@ -229,6 +229,8 @@ Integrate development workflows, deploy applications, and improve existing syste
 
 I continuously develop my engineering capabilities across several complementary areas.
 
+<div align="center">
+
 | Domain | Technical direction |
 |:---|:---|
 | Backend Engineering | Laravel, NestJS, API design |
@@ -237,6 +239,8 @@ I continuously develop my engineering capabilities across several complementary 
 | Application Quality | Security, testing, maintainability |
 | Infrastructure | Linux, Docker |
 | DevOps | CI/CD, automation, deployment workflows |
+
+</div>
 
 My longer-term direction is to strengthen my expertise in **Backend Engineering, Software Architecture, DevOps, and Cloud Infrastructure**.
 
